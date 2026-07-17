@@ -26,7 +26,7 @@ export default function About() {
             </p>
 
             <div className="mt-10" data-reveal>
-              <h3 className="kicker mb-4">Relevant Coursework</h3>
+              <h3 className="kicker mb-4">Management Coursework · MBA, IIM Mumbai</h3>
               <ul className="flex flex-wrap gap-3">
                 {coursework.map((course) => (
                   <li
