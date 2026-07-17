@@ -33,7 +33,18 @@ export const academicMetrics: AcademicMetric[] = [
   { label: 'Class 10th', value: '95%' },
 ];
 
-export const coursework: string[] = [
+export const environmentalCoursework: string[] = [
+  'Air Pollution Control',
+  'Wastewater Engineering',
+  'Drinking Water Supply and Treatment',
+  'Environmental Aspects of Industries',
+  'Environmental Policy and Legislation',
+  'Environmental Geotechnology',
+  'Microbiology and Ecology',
+  'Applied Statistics',
+];
+
+export const managementCoursework: string[] = [
   'Supply Chain Management',
   'Managerial Economics',
   'Human Resource Management',

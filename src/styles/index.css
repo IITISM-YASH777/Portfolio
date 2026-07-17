@@ -56,12 +56,25 @@
     box-shadow: 0 0 32px rgba(0, 229, 160, 0.18);
   }
 
+  .neon-border-aqua {
+    border-color: rgba(102, 217, 255, 0.25);
+  }
+
+  .neon-border-aqua:hover {
+    border-color: rgba(102, 217, 255, 0.7);
+    box-shadow: 0 0 32px rgba(102, 217, 255, 0.18);
+  }
+
   .section-shell {
     @apply mx-auto w-full max-w-6xl px-6 md:px-10;
   }
 
   .kicker {
     @apply font-display text-xs uppercase tracking-mega text-neon-emerald;
+  }
+
+  .kicker-aqua {
+    @apply text-neon-aqua;
   }
 
   .display-heading {

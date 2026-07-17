@@ -1,6 +1,11 @@
 import SectionHeading from '../components/SectionHeading';
 import { useSectionReveal } from '../hooks/useSectionReveal';
-import { academicMetrics, coursework, education } from '../data/resume';
+import {
+  academicMetrics,
+  education,
+  environmentalCoursework,
+  managementCoursework,
+} from '../data/resume';
 
 export default function About() {
   const ref = useSectionReveal<HTMLElement>();
@@ -26,12 +31,26 @@ export default function About() {
             </p>
 
             <div className="mt-10" data-reveal>
-              <h3 className="kicker mb-4">Management Coursework · MBA, IIM Mumbai</h3>
+              <h3 className="kicker mb-4">Environmental Engineering · B.Tech, IIT (ISM)</h3>
               <ul className="flex flex-wrap gap-3">
-                {coursework.map((course) => (
+                {environmentalCoursework.map((course) => (
                   <li
                     key={course}
                     className="neon-border rounded-full px-4 py-2 text-sm text-white/80"
+                  >
+                    {course}
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="mt-8" data-reveal>
+              <h3 className="kicker kicker-aqua mb-4">Management · MBA (SM), IIM Mumbai</h3>
+              <ul className="flex flex-wrap gap-3">
+                {managementCoursework.map((course) => (
+                  <li
+                    key={course}
+                    className="neon-border neon-border-aqua rounded-full px-4 py-2 text-sm text-white/80"
                   >
                     {course}
                   </li>
