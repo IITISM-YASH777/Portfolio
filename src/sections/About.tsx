@@ -19,15 +19,16 @@ export default function About() {
           {/* Narrative */}
           <div className="lg:col-span-3" data-reveal>
             <p className="text-lg leading-relaxed text-white/85 md:text-xl">
-              I work at the cutting-edge intersection of{' '}
-              <span className="neon-text-emerald">traditional environmental engineering</span> and{' '}
-              <span className="neon-text-aqua">modern applied AI</span> — bringing spatial data
-              intelligence to problems that were once solved with paper maps and gut instinct.
+              I'm an environmental engineer powered by{' '}
+              <span className="neon-text-emerald">passion</span>. From{' '}
+              <span className="font-medium text-white">ESG and sustainability</span> to{' '}
+              <span className="neon-text-aqua">applied AI</span>, I don't just study problems, I
+              build the tools that solve them.
             </p>
             <p className="mt-6 leading-relaxed text-mist">
-              Forest clearance dashboards in Google Earth Engine, landslide risk mapping, auditing
-              the carbon claims of AI itself — I treat regulation, remote sensing, and machine
-              intelligence as one continuous toolkit.
+              Emission analysis at Volvo, clearance analytics at ONGC, two live AI apps, and a
+              published paper on AI's own carbon claims. I take work end to end, from field data
+              to final decision.
             </p>
 
             <div className="mt-10" data-reveal>

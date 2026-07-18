@@ -21,7 +21,7 @@ export const education: EducationEntry[] = [
     institution: 'IIT (ISM) Dhanbad & IIM Mumbai',
     degree: 'Diploma in Management Studies',
     detail: 'Dual degree MBA (SM) IIM Mumbai',
-    timeline: 'Expected May 2028',
+    timeline: 'Expected May 2029',
     logo: '/logos/IITISM_LOGO.jpeg',
   },
 ];
@@ -124,7 +124,7 @@ export const projects: Project[] = [
     tag: 'Live AI App',
     tools: ['Python', 'scikit-learn', 'NLTK', 'TF-IDF', 'Streamlit'],
     description:
-      'End-to-end NLP app that scores and ranks candidate resumes against any job description using TF-IDF and cosine similarity — instant, interpretable shortlists.',
+      'End-to-end NLP app that scores and ranks candidate resumes against any job description using TF-IDF and cosine similarity, giving instant, interpretable shortlists.',
     metric: 'Instant ranked shortlist · interpretable match scores',
     accent: 'aqua',
     app: 'https://resumerankerld-jw2dguaztp8nkrkkwcmdpp.streamlit.app/',
@@ -148,7 +148,7 @@ export const projects: Project[] = [
     tag: 'BCCL, Dhanbad',
     tools: ['Air Pollution Engg', 'Techno-Economic Analysis', 'PM10 Mitigation'],
     description:
-      'Three-tier dust mitigation design — dry-fog crushers, sealed conveyors, IoT ambient monitoring — bringing PM10 down to NAAQS-compliant levels at BCCL coal handling plants.',
+      'Three-tier dust mitigation design — dry-fog crushers, sealed conveyors, IoT ambient monitoring, bringing PM10 down to NAAQS-compliant levels at BCCL coal handling plants.',
     metric: '75-85% PM10 reduction · Rs 11.55 Cr CAPEX',
     accent: 'aqua',
     pdf: '/docs/bccl-dust-emission-control.pdf',
@@ -212,16 +212,16 @@ export const skillCategories: SkillCategory[] = [
 
 export const certifications: Certification[] = [
   {
-    name: 'Artificial Intelligence Mentorship Program',
-    issuer: 'LaunchED Global · Skill India / MSME-recognized',
-    image: '/certs/thumbs/ai-mentorship-launched.jpg',
-    pdf: '/certs/ai-mentorship-launched.pdf',
-  },
-  {
     name: 'ESG Reporting — GRI, ISSB & BRSR',
     issuer: 'The ESG Institute · CPD-accredited · Jan 2026',
     image: '/certs/thumbs/esg-reporting.jpg',
     pdf: '/certs/esg-reporting.pdf',
+  },
+  {
+    name: 'Artificial Intelligence Mentorship Program',
+    issuer: 'LaunchED Global · Skill India / MSME-recognized',
+    image: '/certs/thumbs/ai-mentorship-launched.jpg',
+    pdf: '/certs/ai-mentorship-launched.pdf',
   },
   {
     name: 'Remote Sensing & GIS Summer Training',
