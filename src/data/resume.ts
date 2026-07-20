@@ -206,7 +206,6 @@ export const skillCategories: SkillCategory[] = [
       'Debatist — LitC (Debating society)',
       'State-level Kabaddi',
       'Athletics',
-      'Cricket',
     ],
   },
 ];
