@@ -76,13 +76,17 @@ export default function Skills() {
                         }`}
                       >
                         {icon && (
-                          <img
-                            src={icon}
-                            alt=""
-                            aria-hidden
-                            className="h-6 w-6 shrink-0 rounded-full object-cover"
-                            loading="lazy"
-                          />
+                          <span
+                            className={`flex h-7 w-7 shrink-0 items-center justify-center overflow-hidden rounded-full border border-white/10 p-1 ${icon.bg}`}
+                          >
+                            <img
+                              src={icon.src}
+                              alt=""
+                              aria-hidden
+                              className="h-full w-full object-contain"
+                              loading="lazy"
+                            />
+                          </span>
                         )}
                         {item}
                       </motion.li>

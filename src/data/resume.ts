@@ -211,12 +211,27 @@ export const skillCategories: SkillCategory[] = [
   },
 ];
 
-/** Small icons shown before matching skill/leadership chips. */
-export const skillItemIcons: Record<string, string> = {
-  'Carbon Market Expert — Decoding Sustainability': '/logos/decoding-sustainability.png',
-  'Project Co-head — Society of Environmental Science and Engineering': '/logos/sese.png',
-  'Associate — Product Management Club': '/logos/pm-club.png',
-  'Debatist — LitC (Debating society)': '/logos/litc.png',
+/**
+ * Small icons shown before matching skill/leadership chips. `bg` matches each
+ * logo's own baked-in background so the contained logo blends seamlessly.
+ */
+export const skillItemIcons: Record<string, { src: string; bg: string }> = {
+  'Carbon Market Expert — Decoding Sustainability': {
+    src: '/logos/decoding-sustainability.png',
+    bg: 'bg-white',
+  },
+  'Project Co-head — Society of Environmental Science and Engineering': {
+    src: '/logos/sese.png',
+    bg: 'bg-[#2f2c39]',
+  },
+  'Associate — Product Management Club': {
+    src: '/logos/pm-club.png',
+    bg: 'bg-black',
+  },
+  'Debatist — LitC (Debating society)': {
+    src: '/logos/litc.png',
+    bg: 'bg-black',
+  },
 };
 
 export const certifications: Certification[] = [
