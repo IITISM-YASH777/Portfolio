@@ -1,0 +1,32 @@
+name: Keep Streamlit apps awake
+
+# Visits the two embedded Streamlit AI apps on a schedule so they don't sleep
+# on the free tier and stay ready for portfolio visitors.
+on:
+  schedule:
+    - cron: '0 */6 * * *' # every 6 hours (UTC)
+  workflow_dispatch: {} # allows a manual run from the Actions tab
+
+permissions:
+  contents: read
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      # Install Playwright in an isolated temp dir so the repo's own
+      # package.json is never touched, then run the visit script there.
+      - name: Keep apps awake
+        run: |
+          mkdir -p /tmp/ka && cd /tmp/ka
+          npm init -y >/dev/null 2>&1
+          npm install playwright@1 >/dev/null 2>&1
+          npx playwright install --with-deps chromium
+          cp "$GITHUB_WORKSPACE/scripts/keep-alive.mjs" .
+          node keep-alive.mjs
