@@ -210,6 +210,12 @@ export const skillCategories: SkillCategory[] = [
   },
 ];
 
+/** Small icons shown before matching skill/leadership chips. */
+export const skillItemIcons: Record<string, string> = {
+  'Project Co-head — Society of Environmental Science and Engineering': '/logos/sese.png',
+  'Associate — Product Management Club': '/logos/pm-club.png',
+};
+
 export const certifications: Certification[] = [
   {
     name: 'ESG Reporting — GRI, ISSB & BRSR',

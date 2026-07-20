@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import SectionHeading from '../components/SectionHeading';
 import { useSectionReveal } from '../hooks/useSectionReveal';
-import { certifications, skillCategories } from '../data/resume';
+import { certifications, skillCategories, skillItemIcons } from '../data/resume';
 
 const ALL = 'all';
 
@@ -61,19 +61,33 @@ export default function Skills() {
                   {category.label}
                 </h3>
                 <ul className="mt-6 flex flex-wrap gap-2.5">
-                  {category.items.map((item) => (
-                    <motion.li
-                      key={item}
-                      whileHover={{ scale: 1.06 }}
-                      className={`rounded-full border px-4 py-2 text-sm text-white/85 transition-colors duration-300 ${
-                        category.accent === 'emerald'
-                          ? 'border-neon-emerald/25 hover:border-neon-emerald/70 hover:bg-neon-emerald/10'
-                          : 'border-neon-aqua/25 hover:border-neon-aqua/70 hover:bg-neon-aqua/10'
-                      }`}
-                    >
-                      {item}
-                    </motion.li>
-                  ))}
+                  {category.items.map((item) => {
+                    const icon = skillItemIcons[item];
+                    return (
+                      <motion.li
+                        key={item}
+                        whileHover={{ scale: 1.06 }}
+                        className={`flex items-center gap-2 rounded-full border px-4 py-2 text-sm text-white/85 transition-colors duration-300 ${
+                          icon ? 'pl-2' : ''
+                        } ${
+                          category.accent === 'emerald'
+                            ? 'border-neon-emerald/25 hover:border-neon-emerald/70 hover:bg-neon-emerald/10'
+                            : 'border-neon-aqua/25 hover:border-neon-aqua/70 hover:bg-neon-aqua/10'
+                        }`}
+                      >
+                        {icon && (
+                          <img
+                            src={icon}
+                            alt=""
+                            aria-hidden
+                            className="h-6 w-6 shrink-0 rounded-full object-cover"
+                            loading="lazy"
+                          />
+                        )}
+                        {item}
+                      </motion.li>
+                    );
+                  })}
                 </ul>
               </motion.div>
             ))}
