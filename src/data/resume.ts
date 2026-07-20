@@ -200,9 +200,10 @@ export const skillCategories: SkillCategory[] = [
     label: 'Activities & Leadership',
     accent: 'aqua',
     items: [
+      'Carbon Market Expert — Decoding Sustainability',
       'Project Co-head — Society of Environmental Science and Engineering',
       'Associate — Product Management Club',
-      'Club Member — LitC (Debating society)',
+      'Debatist — LitC (Debating society)',
       'State-level Kabaddi',
       'Athletics',
       'Cricket',
@@ -212,8 +213,10 @@ export const skillCategories: SkillCategory[] = [
 
 /** Small icons shown before matching skill/leadership chips. */
 export const skillItemIcons: Record<string, string> = {
+  'Carbon Market Expert — Decoding Sustainability': '/logos/decoding-sustainability.png',
   'Project Co-head — Society of Environmental Science and Engineering': '/logos/sese.png',
   'Associate — Product Management Club': '/logos/pm-club.png',
+  'Debatist — LitC (Debating society)': '/logos/litc.png',
 };
 
 export const certifications: Certification[] = [
