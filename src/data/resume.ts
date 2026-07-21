@@ -200,7 +200,7 @@ export const skillCategories: SkillCategory[] = [
     label: 'Activities & Leadership',
     accent: 'aqua',
     items: [
-      'Carbon Market Expert — Decoding Sustainability',
+      'Founding Contributor — Carbon Markets, Decoding Sustainability',
       'Project Co-head — Society of Environmental Science and Engineering',
       'Associate — Product Management Club',
       'Debatist — LitC (Debating society)',
@@ -215,7 +215,7 @@ export const skillCategories: SkillCategory[] = [
  * logo's own baked-in background so the contained logo blends seamlessly.
  */
 export const skillItemIcons: Record<string, { src: string; bg: string }> = {
-  'Carbon Market Expert — Decoding Sustainability': {
+  'Founding Contributor — Carbon Markets, Decoding Sustainability': {
     src: '/logos/decoding-sustainability.png',
     bg: 'bg-white',
   },
