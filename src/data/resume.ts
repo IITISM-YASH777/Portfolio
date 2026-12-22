@@ -53,6 +53,29 @@ export const managementCoursework: string[] = [
 
 export const experiences: ExperienceEntry[] = [
   {
+    id: 'eternal',
+    role: 'Climate Tech Intern, Sustainability Team',
+    organization: 'Eternal Limited',
+    location: 'Bengaluru · parent of Zomato, Blinkit, Hyperpure & District',
+    period: 'October 2026 – Present',
+    accent: 'aqua',
+    logo: '/logos/eternal.jpg',
+    logoStyle: 'chip',
+    stats: [
+      { value: '120+', label: 'climate tech startups profiled' },
+      { value: '3', label: 'focus areas: waste, cooling & water' },
+      { value: '100+', label: 'attendees at a co-organised sustainability event' },
+    ],
+    highlights: [
+      'Find and evaluate climate solutions for operations across dark stores, kitchens and warehouses.',
+      "Built the team's climate tech startup tracker, profiling 120+ startups on technology, traction and operational fit.",
+      'Building a warehouse waste strategy across organic waste, plastic circularity and compliance: disposal-record analysis, composting vs depackaging comparisons, and pilot payback modelling.',
+      'Compared evaporative, refrigerant-based and emerging dark store cooling systems on space, water, power and cost to help shortlist pilot options.',
+      'Modelled atmospheric water generation against conventional supply; the analysis informed the decision not to proceed at this stage.',
+      'Compared pick-and-pack methods at two dark stores and proposed an added verification step to reduce order errors.',
+    ],
+  },
+  {
     id: 'ongc',
     role: 'Summer Intern',
     organization: 'ONGC Jorhat',
@@ -98,6 +121,7 @@ export const publication: Publication = {
   title: "Greening AI or AI's Greenwashing? A Net Impact Assessment on Environmental Sustainability",
   role: 'Sole Author',
   venue: 'Published via IISPPR Paper',
+  presented: 'Presented at AI + Environment Summit 2026 · Zurich, Switzerland',
   contributions: [
     'Built a Net Impact Assessment Framework covering lifecycle carbon, water stress, and climate-modelling applications of AI.',
     'Audited Microsoft and Google sustainability disclosures; surfaced systemic greenwashing in AI-infrastructure and net-zero narratives.',
@@ -188,6 +212,9 @@ export const skillCategories: SkillCategory[] = [
     accent: 'aqua',
     items: [
       'ESG Reporting (GRI, ISSB, BRSR)',
+      'Techno-Economic Analysis',
+      'Technology & Vendor Evaluation',
+      'Waste Regulation (SWM Rules 2026, EPR)',
       'Sustainability & Emissions Analysis',
       'Water & Wastewater Treatment (COD, BOD, TSS, AmmN2 parameters)',
       'RS & Geospatial Analysis',
@@ -201,7 +228,7 @@ export const skillCategories: SkillCategory[] = [
     accent: 'aqua',
     items: [
       'Founding Contributor — Carbon Markets, Decoding Sustainability',
-      'Project Co-head — Society of Environmental Science and Engineering',
+      'President — Society of Environmental Science and Engineering',
       'Associate — Product Management Club',
       'Debatist — LitC (Debating society)',
       'State-level Kabaddi',
@@ -219,7 +246,7 @@ export const skillItemIcons: Record<string, { src: string; bg: string }> = {
     src: '/logos/decoding-sustainability.png',
     bg: 'bg-white',
   },
-  'Project Co-head — Society of Environmental Science and Engineering': {
+  'President — Society of Environmental Science and Engineering': {
     src: '/logos/sese.png',
     bg: 'bg-[#2f2c39]',
   },

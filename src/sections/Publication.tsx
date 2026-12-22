@@ -50,6 +50,11 @@ export default function Publication() {
               <span className="rounded-full border border-neon-aqua/40 px-4 py-1.5 font-display text-[11px] font-semibold uppercase tracking-widest text-neon-aqua">
                 {publication.venue}
               </span>
+              {publication.presented && (
+                <span className="rounded-full border border-white/25 bg-white/5 px-4 py-1.5 font-display text-[11px] font-semibold uppercase tracking-widest text-white">
+                  {publication.presented}
+                </span>
+              )}
             </div>
 
             <h3 className="font-display text-2xl font-bold leading-tight text-white md:text-4xl">

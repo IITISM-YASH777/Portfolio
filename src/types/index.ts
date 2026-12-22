@@ -34,6 +34,8 @@ export interface Publication {
   title: string;
   role: string;
   venue: string;
+  /** Where the paper was presented, shown as an extra badge */
+  presented?: string;
   contributions: string[];
   /** Featured banner image shown at the top of the publication card */
   image?: string;

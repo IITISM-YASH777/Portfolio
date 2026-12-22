@@ -26,9 +26,9 @@ export default function About() {
               build the tools that solve them.
             </p>
             <p className="mt-6 leading-relaxed text-mist">
-              Emission analysis at Volvo, clearance analytics at ONGC, two live AI apps, and a
-              published paper on AI's own carbon claims. I take work end to end, from field data
-              to final decision.
+              Climate tech evaluation at Eternal, emission analysis at Volvo, clearance analytics
+              at ONGC, two live AI apps, and a paper on AI's own carbon claims presented in Zurich.
+              I take work end to end, from field data to final decision.
             </p>
 
             <div className="mt-10" data-reveal>
