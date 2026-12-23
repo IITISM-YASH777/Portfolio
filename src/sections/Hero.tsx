@@ -35,15 +35,6 @@ export default function Hero() {
       </div>
 
       <div className="section-shell relative z-10 py-32">
-        <motion.p
-          initial={{ opacity: 0, y: 16 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.15, duration: 0.8 }}
-          className="kicker mb-6"
-        >
-          Portfolio — 2026
-        </motion.p>
-
         <motion.h1
           variants={headingContainer}
           initial="hidden"

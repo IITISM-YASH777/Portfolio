@@ -51,7 +51,17 @@ export default function Publication() {
                 {publication.venue}
               </span>
               {publication.presented && (
-                <span className="rounded-full border border-white/25 bg-white/5 px-4 py-1.5 font-display text-[11px] font-semibold uppercase tracking-widest text-white">
+                <span className="inline-flex items-center gap-2.5 rounded-full border border-white/25 bg-white/5 py-1 pl-1.5 pr-4 font-display text-[11px] font-semibold uppercase tracking-widest text-white">
+                  {publication.presentedLogo && (
+                    <span className="flex h-6 shrink-0 items-center rounded-full bg-white px-2">
+                      <img
+                        src={publication.presentedLogo}
+                        alt="AI + Environment Summit logo"
+                        className="h-3.5 w-auto"
+                        loading="lazy"
+                      />
+                    </span>
+                  )}
                   {publication.presented}
                 </span>
               )}

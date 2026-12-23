@@ -20,6 +20,21 @@ function CompanyLogo({ entry }: { entry: ExperienceEntry }) {
       />
     );
   }
+  if (entry.logoStyle === 'wordmark') {
+    // Tightly trimmed wordmark on a fully opaque white tile (same size and
+    // radius as the chip), centred at ~68% of the tile width so there's no
+    // visible inner box.
+    return (
+      <span className="flex h-16 w-28 shrink-0 items-center justify-center rounded-xl bg-white">
+        <img
+          src={entry.logo}
+          alt={`${entry.organization} logo`}
+          className="h-auto w-[68%] object-contain"
+          loading="lazy"
+        />
+      </span>
+    );
+  }
   return (
     <span className="flex h-16 w-28 shrink-0 items-center justify-center rounded-xl bg-white/95 p-2.5">
       <img
@@ -28,6 +43,24 @@ function CompanyLogo({ entry }: { entry: ExperienceEntry }) {
         className="max-h-full max-w-full object-contain"
         loading="lazy"
       />
+    </span>
+  );
+}
+
+/** Renders a highlight, turning **marked** phrases into subtly brighter, heavier text. */
+function HighlightText({ text }: { text: string }) {
+  const parts = text.split(/\*\*(.+?)\*\*/g);
+  return (
+    <span>
+      {parts.map((part, i) =>
+        i % 2 === 1 ? (
+          <strong key={i} className="font-semibold text-white">
+            {part}
+          </strong>
+        ) : (
+          part
+        ),
+      )}
     </span>
   );
 }
@@ -106,7 +139,7 @@ function TimelineEntry({ entry, index }: { entry: ExperienceEntry; index: number
                   }`}
                   aria-hidden
                 />
-                {highlight}
+                <HighlightText text={highlight} />
               </li>
             ))}
           </ul>

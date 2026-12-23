@@ -25,7 +25,7 @@ export interface ExperienceEntry {
   accent: 'emerald' | 'aqua';
   logo: string;
   /** 'mark' renders the logo directly (transparent artwork); 'chip' places it on a white card */
-  logoStyle: 'mark' | 'chip';
+  logoStyle: 'mark' | 'chip' | 'wordmark';
   highlights: string[];
   stats: ExperienceStat[];
 }
@@ -36,6 +36,8 @@ export interface Publication {
   venue: string;
   /** Where the paper was presented, shown as an extra badge */
   presented?: string;
+  /** Logo of the event where it was presented, shown inside that badge */
+  presentedLogo?: string;
   contributions: string[];
   /** Featured banner image shown at the top of the publication card */
   image?: string;
